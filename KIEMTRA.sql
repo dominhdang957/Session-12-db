@@ -76,6 +76,8 @@ SELECT * FROM view_student_basic;
 CREATE INDEX idx_full_name 
 ON Student(FullName);
 
+DROP INDEX idx_full_name 
+
 EXPLAIN ANALYZE
 SELECT StudentID FROM Student 
 WHERE FullName = 'Nguyen Mai';
